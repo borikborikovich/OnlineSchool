@@ -1,0 +1,900 @@
+<!-- Сообщаем браузеру как стоит обрабатывать эту страницу -->
+<!DOCTYPE html>
+<!-- Оболочка документа, указываем язык содержимого -->
+<html lang="ru">
+   <!-- Заголовок страницы, контейнер для других важных данных (не отображается) -->
+   <head>
+      <!-- Заголовок страницы в браузере -->
+      <title>OnlineSchool</title>
+      <!-- Jquery -->
+      <script src="https://code.jquery.com/jquery-3.6.0.js" integrity="sha256-H+K7U5CnXl1h5ywQfKtSj8PCmoN9aaq30gDh27Xc0jk=" crossorigin="anonymous"></script>
+      <!-- slider -->
+      <link rel="stylesheet" href="slick/slick.css" />
+      <link rel="stylesheet" href="slick/slick-theme.css" />
+      <!-- SimpleBar -->
+      <link rel="stylesheet" href="css/simplebar.css" type="text/css"/>
+      <!-- Подключаем CSS -->
+      <link rel="stylesheet" href="css/style.css" type="text/css"/>
+      <!-- Кодировка страницы -->
+      <meta charset = "UTF-8">
+      <meta name="viewport" content="width=device-width, user-scalable=0">
+      <meta name="description" content="OnlineSchool. Лучшая онлайн-школа.">
+      <meta name="keywords" content="Online School">
+      <!-- Иконка -->
+      <link rel="shortcut icon" href="img/ECU.ico">
+   </head>
+   <!-- Отображаемое тело страницы -->
+   <body id="home" class="lock-padding">
+      <div class="wrapper">
+         <div class="page">
+            <header class="header">
+               <div class="container">
+                  <div class="header_row">
+                     <div class="logo">
+                        <div class="EllipseBlur"></div>
+                        <a href="/" class="logo-text">OnlineSchool</a>
+                     </div>
+
+                     <div class="group">
+                        <div class="start-group">
+                           <div class="img-group">
+                              <img src="img/navbar/time.svg" alt=""/>
+                           </div>
+                           <div class="text">
+                              <p class="title">Запуск</p>
+                              <p class="subtitle">Каждые две недели</p>
+                           </div>
+                        </div>
+                        <div class="duration-group">
+                           <div class="img-group">
+                              <img src="img/navbar/hourglass.svg" alt=""/>
+                           </div>
+                           <div class="text">
+                              <p class="title">Длительность</p>
+                              <p class="subtitle">12 месяцев</p>
+                           </div>
+                        </div>
+                        <div class="format-group">
+                           <div class="img-group">
+                              <img src="img/navbar/laptop.svg" alt=""/>
+                           </div>
+                           <div class="text">
+                              <p class="title">Формат</p>
+                              <p class="subtitle">Заочное обучение</p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </header>
+
+            <main class="main">
+               <div class="main-screen">
+                  <div class="container">
+                     <div class="content-main">
+                        <div class="block1-main">
+                           <h1 class="_anim-items _anim-no-hide">Лучшая онлайн-школа</h1>
+                           <ul>
+                              <li>Обучаем самым передовым навыкам</li>
+                              <li>Гарантируем трудоустройство</li>
+                           </ul>
+
+                           <div class="block-button">
+                              <a href="#form-mail" class="button-signUp">
+                                 Записаться
+                              </a>
+                              <a href="#popup-watch" class="button-watch popup-link">
+                                 <p>Cмотреть программу</p>
+                              </a>
+                           </div>
+
+                           <p class="text-timer">До следующего старта обучения осталось:</p>
+                           <div class="timer">
+                              <div class="day card">
+                                 <p id="days" class="number"></p>
+                                 <p class="timer-text">дни</p>
+                              </div>
+                              <div class="hour card">
+                                 <p id="hour" class="number"></p>
+                                 <p class="timer-text">часы</p>
+                              </div>
+                              <div class="minute card">
+                                 <p id="min" class="number"></p>
+                                 <p class="timer-text">минуты</p>
+                              </div>
+                              <div class="second card">
+                                 <p id="sec" class="number"></p>
+                                 <p class="timer-text">секунды</p>
+                              </div>
+                           </div>
+                        </div>
+                        <div class="block2-main">
+                           <div class="img">
+                           </div>
+                           <div class="card-in-img">
+                              <p class="text-blue">30к+</p>
+                              <p class="text">успешных <br> студентов</p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="training-program">
+                  <div class="container">
+                     <h2 class="_anim-items _anim-no-hide">Программа обучения:</h2>
+                     <div class="stages">
+                        <div class="vertical-line"></div>
+                        <div class="stage">
+                           <div class="stage-circle"><p>1</p></div>
+
+                           <div class="text">
+                              <p class="title">Модуль 1. Введение:</p>
+                              <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus.</p>
+                           </div>
+                        </div>
+
+                        <div class="stage">
+                           <div class="stage-circle"><p>2</p></div>
+                           
+                           <div class="text">
+                              <p class="title">Модуль 2. Освоение основных навыков:</p>
+                              <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus.</p>
+                           </div>
+                        </div>
+
+                        <div class="stage">
+                           <div class="stage-circle"><p>3</p></div>
+                           
+                           <div class="text">
+                              <p class="title">Модуль 3. Получение практических навыков:</p>
+                              <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus.</p>
+                           </div>
+                        </div>
+
+                        <div class="stage">
+                           <div class="stage-circle"><p>4</p></div>
+                           
+                           <div class="text">
+                              <p class="title">Модуль 4. Экзаменация:</p>
+                              <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus.</p>
+                           </div>
+                        </div>
+
+                        <div class="stage stage-last">
+                           <div class="stage-circle"><p>5</p></div>
+                           
+                           <div class="text">
+                              <p class="title">Модуль 5. Практика в компаниях-партнёрах:</p>
+                              <p class="subtitle">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus.</p>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+               </div>
+
+               <div class="who-is-this-program-for">
+                  <div class="container">
+                     <div class="who-is-this-program-for-row">
+                        <h2>Для кого подойдет наша онлайн-школа:</h2>
+
+                        <div class="flex-row">
+                           <div class="flex-col">
+
+                              <div class="card card-first">
+                                 <div class="attention" 
+                                 data-title=" Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. ">
+                                    <img src="img/who-is-this-program-for/attention.svg" alt="">
+                                 </div>
+
+                                 <div class="img">
+                                    <img src="img/who-is-this-program-for/foto1.svg" alt="">
+                                 </div>
+
+                                 <p class="text-in-card">
+                                    Для тех, кто хочет получить новую онлайн профессию
+                                 </p>
+                              </div>
+
+                              <div class="card">
+                                 <div class="attention" 
+                                 data-title=" Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. ">
+                                    <img src="img/who-is-this-program-for/attention.svg" alt="">
+                                 </div>
+
+                                 <div class="img">
+                                    <img class="foto2" src="img/who-is-this-program-for/foto2.svg" alt="">
+                                 </div>
+
+                                 <p class="text-in-card">
+                                    Для тех, кто хочет быть лидером
+                                 </p>
+                              </div>
+                           </div>
+
+                           <div class="flex-col">
+
+                              <div class="card card-first">
+                                 <div class="attention" 
+                                 data-title=" Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. ">
+                                    <img src="img/who-is-this-program-for/attention.svg" alt="">
+                                 </div>
+
+                                 <div class="img">
+                                    <img src="img/who-is-this-program-for/foto3.svg" alt="">
+                                 </div>
+
+                                 <p class="text-in-card">
+                                    Для трудолюбивых
+                                 </p>
+                              </div>
+
+                              <div class="card">
+                                 <div class="attention" 
+                                 data-title=" Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. ">
+                                    <img src="img/who-is-this-program-for/attention.svg" alt="">
+                                 </div>
+
+                                 <div class="img">
+                                    <img src="img/who-is-this-program-for/foto4.svg" alt="">
+                                 </div>
+
+                                 <p class="text-in-card">
+                                    Для педагогов
+                                 </p>
+                              </div>
+                           </div>
+
+                           <div class="flex-col">
+
+                              <div class="card card-first">
+                                 <div class="attention-last" 
+                                 data-title=" Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. ">
+                                    <img src="img/who-is-this-program-for/attention.svg" alt="">
+                                 </div>
+
+                                 <div class="img">
+                                    <img class="foto5" src="img/who-is-this-program-for/foto5.svg" alt="">
+                                 </div>
+
+                                 <p class="text-in-card">
+                                    Для тех, кто хочет заниматься бизнесом
+                                 </p>
+                              </div>
+
+                              <div class="card">
+                                 <div class="attention-last" 
+                                 data-title=" Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus.">
+                                    <img src="img/who-is-this-program-for/attention.svg" alt="">
+                                 </div>
+
+                                 <div class="img">
+                                    <img src="img/who-is-this-program-for/foto6.svg" alt="">
+                                 </div>
+
+                                 <p class="text-in-card">
+                                    Для людей, ищущих соратников
+                                 </p>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="why-us">
+                  <div class="container">
+                     <div class="why-us-row">
+
+                        <div class="row-slider">
+                           <div class="why-us_slider">
+                              <div class="slide">
+                                 <img class="foto" src="img/why-us/foto1.png" alt="">
+                              </div>
+
+                              <div class="slide">
+                                 <img class="foto" src="img/why-us/foto1.png" alt="">
+                              </div>
+
+                              <div class="slide">
+                                 <img class="foto" src="img/why-us/foto1.png" alt="">
+                              </div>
+                           </div>
+                           <div class="row-buttons">
+                              <button type="button" class="btn-last" id="btn-last"></button>
+                              <button type="button" class="btn-next" id="btn-next"></button>
+                           </div>
+                        </div>
+
+                        <div class="info-slider">
+                           <h2>Почему мы?</h2>
+
+                           <div class="card active" id="card1">
+                              <p class="title">Трудоустройство:</p>
+                              <p class="text">Гарантируем трудоустройство после окончания обучения </p>
+                           </div>
+
+                           <div class="card" id="card2">
+                              <p class="title">Бонус:</p>
+                              <p class="text">Стипендия за успеваемость</p>
+                           </div>
+
+                           <div class="card" id="card3">
+                              <p class="title">Выпуск: </p>
+                              <p class="text">Диплом государственного образца </p>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+               </div>
+
+               <div class="start">
+                  <div class="container">
+                     <h2>Старт</h2>
+
+                     <div class="start-content-row">
+                        <div class="list">
+
+                           <ul class="big-ul">
+                              <li class="big-li">
+                                 <ul class="mini-ul">
+                                    <li class="title time">Старт</li>
+                                    <li class="subtitle">каждые две недели</li>
+                                 </ul>
+                              </li>
+
+                              <li class="big-li">
+                                 <ul class="mini-ul">
+                                    <li class="title hourglass">Время занятий</li>
+                                    <li class="subtitle">вт 19:00 - 21:00 по Мск, чт 19:00 - 21:00 по Мск</li>
+                                 </ul>
+                              </li>
+
+                              <li class="big-li">
+                                 <ul class="mini-ul">
+                                    <li class="title laptop">Формат</li>
+                                    <li class="subtitle">онлайн-занятия</li>
+                                 </ul>
+                              </li>
+
+                              <li class="big-li">
+                                 <ul class="mini-ul">
+                                    <li class="title checked">Требование для успешного окончания программы :</li>
+                                    <li class="subtitle">посещение как минимум 80% занятий с группой и сдача экзаменационной сессии</li>
+                                 </ul>
+                              </li>
+
+                              <li class="big-li li-last">
+                                 <ul class="mini-ul">
+                                    <li class="title language">Язык обучения и сдачи экзаменационной сессии:</li>
+                                    <li class="subtitle">русский</li>
+                                 </ul>
+                              </li>
+                           </ul>
+                        </div>
+                        <div class="img">
+                           <img src="img/start/img.png" alt="">
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="trainer">
+                  <div class="container">
+                     <h2>Тренера</h2>
+
+                     <div class="flex-card-row">
+                        <div class="card">
+                           <div class="img-block img-block1">
+                              <center><img src="img/trainer/foto1.png" alt=""></center>
+                           </div>
+                           <div class="text-block">
+                              <p class="title">Антон</p>
+                              <p class="subtitle">Профессионал в области IT</p>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="img-block img-block2">
+                              <center><img src="img/trainer/foto1.png" alt=""></center>
+                           </div>
+                           <div class="text-block">
+                              <p class="title">Борис </p>
+                              <p class="subtitle">Профессионал в области маркетинга</p>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="img-block img-block3">
+                              <center><img src="img/trainer/foto2.png" alt=""></center>
+                           </div>
+                           <div class="text-block">
+                              <p class="title">Мария </p>
+                              <p class="subtitle">Профессионал в области веб-дизайна</p>
+                           </div>
+                        </div>
+                        <div class="card">
+                           <div class="img-block img-block4">
+                              <center><img src="img/trainer/foto2.png" alt=""></center>
+                           </div>
+                           <div class="text-block">
+                              <p class="title">Полина </p>
+                              <p class="subtitle">Профессионал в области рекламы</p>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="how-to-get-involved">
+                  <div class="container">
+                     <div class="how-to-get-involved-row">
+                        <div class="img-block">
+                           <img src="img/how-to-get-involved/check.png" alt="">
+                        </div>
+                        <div class="text-block">
+                           <h2>Как поступить к нам</h2>
+
+                           <div class="stages">
+                              <div class="vertical-line"></div>
+
+                              <div class="stage">
+                                 <div class="stage-circle"><p>1</p></div>
+
+                                 <div class="text">
+                                    <p class="title">Выберите программу обучения</p>
+                                 </div>
+                              </div>
+
+                              <div class="stage">
+                                 <div class="stage-circle"><p>2</p></div>
+                                 
+                                 <div class="text">
+                                    <p class="title">Произведите полную или частичную оплату</p>
+                                 </div>
+                              </div>
+
+                              <div class="stage stage-last">
+                                 <div class="stage-circle"><p>3</p></div>
+                                 
+                                 <div class="text">
+                                    <p class="title">Предоставьте пакет необходимых документов</p>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="coaching">
+                  <div class="container">
+                     <div class="coaching-is">
+                        <h2>OnlineSchool - это</h2>
+
+                        <div class="flex-row">
+                           <div class="flex-col">
+                              <img src="img/what-will-you-learn/certificate1.svg" alt="">
+                              <p class="text">получать новые навыки</p>
+                           </div>
+
+                           <div class="flex-col">
+                              <img src="img/what-will-you-learn/certificate1.svg" alt="">
+                              <p class="text">становиться востребованным</p>
+                           </div>
+
+                           <div class="flex-col">
+                              <img src="img/what-will-you-learn/certificate1.svg" alt="">
+                              <p class="text">больше зарабатывать</p>
+                           </div>
+
+                           <div class="flex-col">
+                              <img src="img/what-will-you-learn/idea2.svg" alt="">
+                              <p class="text">быть профессионалом</p>
+                           </div>
+
+                           <div class="flex-col">
+                              <img src="img/what-will-you-learn/coaching2.svg" alt="">
+                              <p class="text">достигать своих целей</p>
+                           </div>
+                        </div>
+
+                        <div class="text-block">
+                           <p>
+                              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. Nulla ultrices enim nec consequat fermentum.
+                           </p>
+                        </div>
+
+                        <div class="coment">
+                           
+                           <div class="img-block">
+                           </div>
+                           <div class="coment-block">
+                              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                           </div>
+                           <div class="name-block">
+                              <p>Борис (основатель  OnlineSchool)</p>
+                           </div>
+
+                           <div class="bubble bubble1"></div>
+                           <div class="bubble bubble2"></div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="reviews">
+                  <div class="container">
+
+                     <div class="row-slider">
+                        <p class="title">Отзывы</p>
+
+                        <div class="rev_slider">
+                           <div class="slide">
+                              <img src="img/reviews/foto-rev1.png" alt="" width="60px">
+                              <div class="rev-block">
+                                 <p class="coment">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. Nulla ultrices enim nec consequat fermentum. Duis consectetur et ante in laoreet. </p>
+                                 <p class="name">Анна</p>
+                                 <div class="block-star">
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                 </div>
+                              </div>
+                           </div>
+
+                           <div class="slide">
+                              <img src="img/reviews/foto-rev2.png" alt="" width="60px">
+                              <div class="rev-block">
+                                 <p class="coment">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. Nulla ultrices enim nec consequat fermentum. Duis consectetur et ante in laoreet. </p>
+                                 <p class="name">Наталья</p>
+                                 <div class="block-star">
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                 </div>
+                              </div>
+                           </div>
+
+                           <div class="slide">
+                              <img src="img/reviews/foto-rev3.png" alt="" width="60px">
+                              <div class="rev-block">
+                                 <p class="coment">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id nunc eget est aliquam ullamcorper eu eget metus. Nulla ultrices enim nec consequat fermentum. Duis consectetur et ante in laoreet. </p>
+                                 <p class="name">Глеб</p>
+                                 <div class="block-star">
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                    <div class="star"></div>
+                                 </div>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="row-buttons">
+                           <button type="button" class="btn-last" id="btn-last-rev"></button>
+                           <button type="button" class="btn-next" id="btn-next-rev"></button>
+                        </div>
+                     </div>
+
+                  </div>
+               </div>
+
+               <div class="questions">
+                  <div class="container">
+                     <h2>Часто задаваемые вопросы</h2>
+
+                     <div class="spoiler">
+
+                        <!-- spoiler 1 -->
+                        <div class="spoiler_item">
+                           <a href="" class="spoiler_links">
+                              <div data-spoller class="block_title">
+                                 <p class="number">01</p>
+                                 <p class="title">Можно ли оплатить курс в рассрочку?</p>
+                                 <div class="button">
+                                    <div class="button_line line_vertical"></div>
+                                    <div class="button_line line_horizontal"></div>
+                                 </div>
+                              </div>
+                           </a>
+                           <div class="spoiler_body">
+                              <p class="text">
+                                 Lorem ipsum dolor sit amet consectetur adipisicing, elit. Repellat rerum quasi, non voluptatem repellendus. Inventore modi enim eius, itaque nihil, illum, repudiandae laboriosam ipsam tempore dolorum tenetur harum quo veritatis!
+                              </p>
+                           </div>
+                        </div>
+                        <!-- spoiler 2 -->
+                        <div class="spoiler_item">
+                           <a href="" class="spoiler_links">
+                              <div data-spoller class="block_title">
+                                 <p class="number">02</p>
+                                 <p class="title">Подходит ли мне этот курс?</p>
+                                 <div class="button">
+                                    <div class="button_line line_vertical"></div>
+                                    <div class="button_line line_horizontal"></div>
+                                 </div>
+                              </div>
+                           </a>
+                           <div class="spoiler_body">
+                              <p class="text">
+                                 Lorem ipsum dolor sit amet consectetur adipisicing, elit. Repellat rerum quasi, non voluptatem repellendus. Inventore modi enim eius, itaque nihil, illum, repudiandae laboriosam ipsam tempore dolorum tenetur harum quo veritatis!
+                              </p>
+                           </div>
+                        </div>
+                        <!-- spoiler 3 -->
+                        <div class="spoiler_item">
+                           <a href="" class="spoiler_links">
+                              <div data-spoller class="block_title">
+                                 <p class="number">03</p>
+                                 <p class="title">Сколько длится обучение?</p>
+                                 <div class="button">
+                                    <div class="button_line line_vertical"></div>
+                                    <div class="button_line line_horizontal"></div>
+                                 </div>
+                              </div>
+                           </a>
+                           <div class="spoiler_body">
+                              <p class="text">
+                                 Lorem ipsum dolor sit amet consectetur adipisicing, elit. Repellat rerum quasi, non voluptatem repellendus. Inventore modi enim eius, itaque nihil, illum, repudiandae laboriosam ipsam tempore dolorum tenetur harum quo veritatis!
+                              </p>
+                           </div>
+                        </div>
+                        <!-- spoiler 4 -->
+                        <div class="spoiler_item">
+                           <a href="" class="spoiler_links">
+                              <div data-spoller class="block_title">
+                                 <p class="number">04</p>
+                                 <p class="title">В каких компаниях будет проходить практика?</p>
+                                 <div class="button">
+                                    <div class="button_line line_vertical"></div>
+                                    <div class="button_line line_horizontal"></div>
+                                 </div>
+                              </div>
+                           </a>
+                           <div class="spoiler_body">
+                              <p class="text">
+                                 Lorem ipsum dolor sit amet consectetur adipisicing, elit. Repellat rerum quasi, non voluptatem repellendus. Inventore modi enim eius, itaque nihil, illum, repudiandae laboriosam ipsam tempore dolorum tenetur harum quo veritatis!
+                              </p>
+                           </div>
+                        </div>
+
+
+                     </div>
+
+                  </div>
+               </div>
+
+               <div class="rates">
+                  <div class="container">
+                     <h2>Программы:</h2>
+                     <div class="flex-card-row">
+                        <div class="card">
+                           <div class="content">
+                              <div class="title-box">
+                                 <p>
+                                    Веб-дизайн
+                                 </p>
+                              </div>
+                              <p class="subtitle">Lorem ipsum dolor sit amet consectetur adipisicing, elit.</p>
+                              <div class="list">
+                                 <ul>
+                                    <li>3 sit</li>
+                                    <li>6 elit</li>
+                                    <li>4 adipisicing</li>
+                                    <li>2 dolor</li>
+                                    <li>35 itaque</li>
+                                    <li>7 illum</li>
+                                    <li>6 repudiandae</li>
+                                    <li>6 Inventore</li>
+                                 </ul>
+                              </div>
+                              <div class="price">
+                                 <div class="full-price">
+                                    <p class="bold-text">70.000₽</p>
+                                    <p class="normal-text">Полная стоимость программы</p>
+                                 </div>
+                                 <div class="promotion-price">
+                                    <p class="bold-text">85.000₽</p>
+                                    <p class="normal-text">до 31.12.2022</p>
+                                 </div>
+                                 <p class="text">При оплате частями переплата 6.000₽</p>
+                              </div>
+                              <div class="button-row">
+                                 <a href="#popup-error" class="popup-link">
+                                    <div class="button1"><p>Забронировать</p></div>
+                                 </a>
+                                 <a href="#popup-error" class="popup-link">
+                                    <div class="button2"><p>Оплата частями</p></div>
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+
+                        <div class="card">
+                           <div class="content">
+                              <div class="title-box">
+                                 <p>
+                                    Программирование
+                                 </p>
+                              </div>
+                              <p class="subtitle">Inventore modi enim eius, itaque nihil, illum, repudiandae</p>
+                              <div class="list">
+                                 <ul>
+                                    <li>35 itaque</li>
+                                    <li>7 illum</li>
+                                    <li>6 repudiandae</li>
+                                    <li>6 Inventore</li>
+                                    <li>6 elit</li>
+                                    <li>4 adipisicing</li>
+                                    <li>2 dolor</li>
+                                 </ul>
+                              </div>
+                              <div class="price">
+                                 <div class="full-price">
+                                    <p class="bold-text">100.000₽</p>
+                                    <p class="normal-text">Полная стоимость программы</p>
+                                 </div>
+                                 <div class="promotion-price">
+                                    <p class="bold-text">120.000₽</p>
+                                    <p class="normal-text">до 31.12.2022</p>
+                                 </div>
+                                 <p class="text">При оплате частями переплата 10.000 ₽</p>
+                              </div>
+                              <div class="button-row">
+                                 <a href="#popup-error" class="popup-link">
+                                    <div class="button1"><p>Забронировать</p></div>
+                                 </a>
+                                 <a href="#popup-error" class="popup-link">
+                                    <div class="button2"><p>Оплата частями</p></div>
+                                 </a>
+                              </div>
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="form-mail" id="form-mail">
+                  <div class="container">
+                     
+                     <div class="menu-container">
+                        <form>
+                           <div class="form-col-img">
+                              <div class="img"></div>
+                           </div>
+                           <div class="form-col-form">
+                              <legend>Оставьте заявку, чтобы с вами связались</legend>
+
+                              <div class="form-group">
+                                 <input required  type="text" name="user_name" placeholder="Ваше имя">
+                              </div>
+
+                              <div class="form-group">
+                                 <input required  type="email" name="user_email" placeholder="Ваш email">
+                              </div>
+
+                              <div class="form-group">
+                                 <input required  value="" class="tel" type="text" name="user_phone" placeholder="Номер телефона">
+                              </div>
+
+                              <a href="#popup-error" class="popup-link">
+                                 <div class="btn"><p>Отправить</p></div>
+                              </a>
+                           </div>
+                        </form>
+                     </div>
+                     
+                  </div>
+               </div>
+            </main>
+
+            <footer class="footer">
+               <div class="container">
+                  <div class="footer-row">
+                     <div class="flex-row">
+
+                        <div class="flex-col">
+                           <div class="logo">
+                              <div class="EllipseBlur"></div>
+                              <a href="/" class="logo-text">OnlineSchool</a>
+                           </div>
+
+                           <p class="text-footer">© 2025г.Все права защищены.</p>
+                        </div>
+
+                        <div class="flex-row-mini">
+                           <div class="flex-col-mini">
+                              <a href="#popup-regulations" class="link-footer popup-link">Правила оплаты обучения</a>
+                              <a href="#popup-politics" class="link-footer popup-link">Политика по возврату средств</a>
+                           </div>
+
+                           <div class="flex-col-mini-soc">
+                              <div class="text_copy_link link-phone">+79999999999</div>
+                              <div class="text_copy_link link-mail">onlineschool@post.kz</div>
+                              <div class="copy_link_mess">Скопировано в буфер обмена</div>
+                           </div>
+                        </div>
+
+                     </div>
+                  </div>
+               </div>
+            </footer>
+         </div>
+      </div>
+
+      <!-- Popup -->
+      <div id="popup-watch" class="popup">
+         <div class="popup_body">
+            <div class="popup_content-video">
+               <iframe width="560" height="315" src="--" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+         </div>
+      </div>
+      <div id="popup-regulations" class="popup" data-simplebar>
+         <div class="popup_body">
+            <div class="popup_content">
+               <a href="#" class="popup_close_shell close-popup">
+                  <div class="popup_close"></div>
+               </a>
+               <div class="popup_title">Правила оплаты обучения</div>
+               <div class="popup_text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing, elit. Repellat rerum quasi, non voluptatem repellendus. Inventore modi enim eius, itaque nihil, illum, repudiandae laboriosam ipsam tempore dolorum tenetur harum quo veritatis!
+               </div>
+            </div>
+         </div>
+      </div>
+      <div id="popup-politics" class="popup" data-simplebar>
+         <div class="popup_body">
+            <div class="popup_content">
+               <a href="#" class="popup_close_shell close-popup">
+                  <div class="popup_close"></div>
+               </a>
+               <div class="popup_title">Политика по возврату средств</div>
+               <div class="popup_text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore, laudantium, enim? Totam, facere distinctio, repellendus eum veniam tempora recusandae. Et in similique doloremque, quaerat dolor fugit ea a iusto quidem. Nobis cum vero doloremque eos quidem at cumque, soluta illum rem rerum reprehenderit repellat asperiores corrupti neque cupiditate possimus ipsa iusto. Beatae, temporibus amet quae excepturi expedita dolor ab quas repellat ipsum praesentium tempora placeat dolorum, quia minima quod. Sed eveniet perferendis, blanditiis non ducimus minus accusantium neque modi dolore soluta commodi iusto error. Doloribus ut hic necessitatibus id ipsa at sunt ipsam fugit architecto nemo, unde numquam magni vel neque assumenda sed ex eligendi possimus, maxime distinctio. Laborum eligendi voluptatum nobis, ipsam dolores iure quod, nam debitis error! Fuga quidem beatae minus ab expedita laboriosam rerum voluptatem atque ratione nobis maiores, nihil ea architecto. Omnis nobis optio sequi in voluptas, ab ea est non aliquid, modi fugiat debitis porro possimus architecto itaque, libero totam iste nemo veniam doloremque reiciendis dolorum eum aliquam rem! Explicabo minus sequi nemo voluptates beatae magni nobis reiciendis, culpa deleniti possimus, quaerat similique asperiores, distinctio accusamus temporibus fugit, ut perspiciatis dignissimos ipsa veniam dolorum voluptatibus dolore ex incidunt? Dolor dolorum libero, tenetur quae magnam a, inventore nulla dicta officia, rerum doloribus. Nisi voluptatum, dicta quisquam alias laborum laudantium nam consectetur necessitatibus sed perspiciatis dolores, soluta optio pariatur impedit nostrum temporibus quidem doloribus blanditiis esse. Nulla adipisci rerum ex, laudantium in aliquam distinctio error voluptatibus eius, maiores veritatis, itaque, accusantium culpa amet facilis blanditiis molestiae id dolore vero. Eveniet voluptas repellat, ipsum sit magnam ut vitae eum libero! Sunt incidunt error, exercitationem deleniti, earum autem architecto provident, et maxime veritatis dolorum sit minus ratione! Architecto sequi nobis temporibus accusantium ut earum aspernatur, nostrum, iusto nisi provident et. A excepturi quo tempora ab, qui harum suscipit velit.
+               </div>
+            </div>
+         </div>
+      </div>
+      <div id="popup-error" class="popup" data-simplebar>
+         <div class="popup_body">
+            <div class="popup_content popup_content-error">
+               <a href="#" class="popup_close_shell close-popup">
+                  <div class="popup_close"></div>
+               </a>
+               <div class="popup_title">ERROR</div>
+            </div>
+         </div>
+      </div>
+
+      <!-- JS -->
+      <!-- slick -->
+      <script src="slick/slick.min.js"></script>
+      <!-- main js -->
+      <script src="js/script.js"></script>
+      <!-- animation scroll -->
+      <script src="js/animationScroll.js"></script>
+      <!-- scroll anchor -->
+      <script src="js/scroll_anchor.js"></script>
+      <!-- why-us_slider -->
+      <script src="js/why-us_slider.js"></script>
+      <!-- rev_slider -->
+      <script src="js/rev_slider.js"></script>
+      <!-- spoller -->
+      <script src="js/spoiler.js"></script>
+      <!-- email_mask -->
+      <script src="js/email_mask.js"></script>
+      <!-- phone_mask -->
+      <script src="js/phone_mask.js"></script>
+      <!-- copy_text_in_link -->
+      <script src="js/copy_text_in_link.js"></script>
+      <!-- popup -->
+      <script src="js/popup.js"></script>
+   </body>
+</html>
